@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promociones · Stilo</title>
+  <meta name="description" content="Sitio web informativo de un local dentro de una galería.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600..800&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="Logo">
+      <span class="name" id="site-name">Stilo</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html" >Inicio</a></li>
+        <li><a href="nosotros.html" >Nosotros</a></li>
+        <li><a href="productos.html" class="active">Productos</a></li>
+        <li><a href="promociones.html" class="active">Promociones</a></li>
+        <li><a href="contacto.html" >Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+
+<section class="section">
+  <div class="container">
+    <h1 style="font-family:'Playfair Display', serif;">Promociones</h1>
+    <p style="color:var(--muted)">Elegí una promoción, cargá cantidades y te mostramos el total sin descuento, el descuento aplicado y el total final con ahorro.</p>
+
+    <div class="card" style="padding:1rem 1.25rem; margin:1rem 0;">
+      <h2 style="margin-top:0">Elegí una promoción</h2>
+      <label class="row" style="display:flex;gap:.5rem;align-items:center;margin:.35rem 0;">
+        <input type="radio" name="promo" value="2x50" checked>
+        <span><strong>Llevá 2</strong> y obtené <strong>50% en el segundo</strong>.</span>
+      </label>
+      <label class="row" style="display:flex;gap:.5rem;align-items:center;margin:.35rem 0;">
+        <input type="radio" name="promo" value="3x2">
+        <span><strong>3×2</strong> en productos seleccionados.</span>
+      </label>
+      <label class="row" style="display:flex;gap:.5rem;align-items:center;margin:.35rem 0;">
+        <input type="radio" name="promo" value="10mas30k">
+        <span><strong>10% de descuento</strong> por compras superiores a <strong>$30.000</strong>.</span>
+      </label>
+    </div>
+
+    <div class="card" style="padding:1rem 1.25rem; margin:1rem 0;">
+      <h2 style="margin-top:0">Productos y cantidades</h2>
+      <div id="items" class="grid" style="display:grid;grid-template-columns:1fr;gap:.5rem;max-width:640px">
+        <div class="item" data-name="Ramo Primavera" data-price="12000" data-eligible="true" style="display:grid;grid-template-columns:1fr auto 100px;align-items:center;gap:.5rem;">
+          <span>Ramo Rosas</span>
+          <span style="color:var(--muted)">$25.000</span>
+          <input type="number" min="0" value="0" class="qty">
+        </div>
+        <div class="item" data-name="Ramo Clásico" data-price="9500" data-eligible="true" style="display:grid;grid-template-columns:1fr auto 100px;align-items:center;gap:.5rem;">
+          <span>Ramo Primaveral</span>
+          <span style="color:var(--muted)">$15.000</span>
+          <input type="number" min="0" value="0" class="qty">
+        </div>
+        <div class="item" data-name="Ramo Deluxe" data-price="18500" data-eligible="false" style="display:grid;grid-template-columns:1fr auto 100px;align-items:center;gap:.5rem;">
+          <span>Ramo Rosas Blancas</span>
+          <span style="color:var(--muted)">$35.000</span>
+          <input type="number" min="0" value="0" class="qty">
+        </div>
+        <div class="item" data-name="Ramo Amarillo" data-price="14000" data-eligible="false" style="display:grid;grid-template-columns:1fr auto 100px;align-items:center;gap:.5rem;">
+          <span>Ramo Primaveral Amarillo</span>
+          <span style="color:var(--muted)">$30.000</span>
+          <input type="number" min="0" value="0" class="qty">
+        </div>
+      </div>
+      <p style="color:var(--muted);margin:.75rem 0 0 0;max-width:640px">En <strong>3×2</strong> solo participan productos seleccionados (ej.: Ramo Primavera y Ramo Clásico).</p>
+      <button id="btn-calcular" class="btn" style="margin-top:.75rem">Calcular</button>
+    </div>
+
+    <div class="card" style="padding:1rem 1.25rem; margin:1rem 0;">
+      <h2 style="margin-top:0">Resultados</h2>
+      <div id="resultados" style="font-size:1.05rem">
+        <p><strong>Total sin descuento:</strong> <span id="total-sin">$0</span></p>
+        <p><strong>Descuento aplicado:</strong> <span id="descuento">$0</span></p>
+        <p><strong>Total final con ahorro:</strong> <span id="total-final">$0</span></p>
+      </div>
+      <small style="color:var(--muted)">Promos no acumulables entre sí.</small>
+    </div>
+
+  </div>
+</section>
+
+<script src="promociones.js"></script>
+
+
+<footer>
+  <div class="container">
+    <div class="grid-2">
+      <div>
+        <strong id="footer-name">Stilo</strong><br>
+        Olivos — Calidad y atención personalizada.
+      </div>
+      <div class="info">
+        <span>Dirección: Gdor. Marcelino Ugarte 3130, B1636GGQ Olivos, Provincia de Buenos Aires</span>
+        <span>Tel: +54 9 11 38932914</span>
+        <span>Email: floreiastilo@gmail.com</span>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

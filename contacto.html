@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · Stilo</title>
+  <meta name="description" content="Sitio web informativo de un local dentro de una galería.">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600..800&family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="Logo">
+      <span class="name" id="site-name">Stilo</span>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html" >Inicio</a></li>
+        <li><a href="nosotros.html" >Nosotros</a></li>
+        <li><a href="productos.html" >Productos</a></li>
+        <li><a href="promociones.html">Promociones</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+<section class="section">
+  <div class="container grid-2">
+    <div>
+      <h1 style="font-family:'Playfair Display', serif;">Contacto</h1>
+      <p>Escribinos o acercate a nuestro local dentro de la galería.</p>
+      <form class="form" onsubmit="event.preventDefault(); alert('¡Gracias! Esto es un formulario de muestra.');">
+        <input required placeholder="Nombre" name="nombre">
+        <input required type="email" placeholder="Email" name="email">
+        <textarea placeholder="Consulta" name="mensaje"></textarea>
+        <button class="btn">Enviar</button>
+      </form>
+    </div>
+    <div>
+      <ul class="info">
+        <li><strong>Dirección: Gdor. Marcelino Ugarte 3130, B1636GGQ Olivos, Provincia de Buenos Aires</strong> Local 12, Galería Central</li>
+        <li><strong>Teléfono:</strong> +54 9 11 38932914</li>
+        <li><strong>Email:</strong> floreiastilo@gmail.com</li>
+        <li><strong>Instagram:</strong> @floreiastilo</li>
+      </ul>
+      
+<iframe class="map" loading="lazy" allowfullscreen
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.9627190981486!2d-58.483648!3d-34.510963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb05cdeaf85db%3A0x47efbbf5cf2c7f0!2sGdor.%20Marcelino%20Ugarte%203130%2C%20B1636GGQ%20Olivos%2C%20Provincia%20de%20Buenos%20Aires!5e0!3m2!1ses-419!2sar!4v1700000000000">
+</iframe>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="grid-2">
+      <div>
+        <strong id="footer-name">Stilo</strong><br>
+        Olivos — Calidad y atención personalizada.
+      </div>
+      <div class="info">
+        <span>Dirección: Gdor. Marcelino Ugarte 3130, B1636GGQ Olivos, Provincia de Buenos Aires</span>
+        <span>Tel: +54 9 11 38932914</span>
+        <span>Email: floreiastilo@gmail.com</span>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
